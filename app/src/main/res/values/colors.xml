@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <color name="colorPrimary">#513a1c</color>
+        <color name="colorAccent">#513a1c</color>
+        <color name="textColor">#333333</color>
+        <color name="backgroundColor">#F5F5F5</color>
+        <color name="danger">#DC3545</color>
+        <color name="success">#198754</color>
+        <color name="muted">#6b798d</color>
+        <color name="white">#ffffff</color>
+        <color name="orange">#FF9800</color>
+        <color name="green">#4CAF50</color>
+
+                <color name="primary">#6200EE</color>
+                <color name="primary_dark">#3700B3</color>
+                <color name="yellow">#FFC107</color>
+                <color name="blue">#2196F3</color>
+                <color name="light_gray">#F5F5F5</color>
+
+        <color name="stock_critical">#FF0000</color>    <!-- Red -->
+        <color name="stock_low">#FFA500</color>        <!-- Orange/Yellow -->
+        <color name="stock_normal">#000000</color>     <!-- Black -->
+
+
+                <!-- Existing colors -->
+                <color name="primary_color">#2196F3</color>
+
+                <color name="black">#000000</color>
+                <color name="gray">#757575</color>
+                <color name="red">#F44336</color>
+
+                <!-- New colors for admin dashboard -->
+                <color name="card_blue">#2196F3</color>
+                <color name="card_green">#4CAF50</color>
+                <color name="card_orange">#FF9800</color>
+                <color name="card_purple">#9C27B0</color>
+
+
+
+                <!-- Coffee Theme Colors -->
+                <color name="coffee_dark_brown">#6F4E37</color>
+                <color name="coffee_medium_brown">#A67B5B</color>
+                <color name="coffee_light_brown">#D2B48C</color>
+                <color name="coffee_cream">#F5F5DC</color>
+
+        <color name="coffee_warning">#FF9800</color>
+        <color name="coffee_error">#F44336</color>
+        <color name="coffee_success">#4CAF50</color>
+
+
+                <!-- Add these colors if not existing -->
+                <color name="colorPrimaryLight">#E3F2FD</color>
+                <color name="colorPrimaryDark">#1976D2</color>
+        <color name="gray_dark" />
+        <color name="gray_light" />
+        <color name="card_stroke" />
+        <color name="primary_light" />
+
+        <color name="coffee_brown">#5D4037</color>
+        <color name="coffee_medium">#6D4C41</color>
+        <color name="coffee_mocha">#8D6E63</color>
+        <color name="coffee_latte">#A1887F</color>
+        <color name="coffee_light_cream">#EFEBE9</color>
+        <color name="coffee_accent">#D84315</color>
+        <color name="coffee_accent_light">#FF6E40</color>
+
+        <color name="coffee_white">#FAFAFA</color>
+        <color name="coffee_text_dark">#3E2723</color>
+        <color name="coffee_text_medium">#5D4037</color>
+        <color name="coffee_text_light">#8D6E63</color>
+
+</resources>
